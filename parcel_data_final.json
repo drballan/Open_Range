@@ -1,0 +1,4806 @@
+[
+ {
+   "Order_ID": "3_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "BG Land Developments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "#N/A",
+   "Description": "Mobile Home",
+   "Address (from Property Tax Spreadsheet)": "138 LL Harwell Rd Gastonia NC 28056",
+   "Address (from Regrid or Google Maps)": "138 Ll Harwell Rd, Gastonia, NC 28056",
+   "lat": 35.250556,
+   "lng": -81.258751,
+   "Parcel_ID": "150866",
+   "County": "Gaston",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  127,310 ",
+   "MLS Acerage": "  9.79 ",
+   "Regrid Acerage": "  9.78 ",
+   "TBA": "  1,216 ",
+   "GLA": "  1,216 ",
+   "Load Factor": "",
+   "Details": "Harwell Estates MHP-102 02-23-7910 10 12",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "1_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "BG Land Developments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mobile Home",
+   "Address (from Property Tax Spreadsheet)": "153 LL Harwell Rd Gastonia NC 28056",
+   "Address (from Regrid or Google Maps)": "153 Ll Harwell Rd, Gastonia, NC 28056",
+   "lat": 35.191735,
+   "lng": -81.137313,
+   "Parcel_ID": "150868",
+   "County": "Gaston",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  27,870 ",
+   "MLS Acerage": "  1.35 ",
+   "Regrid Acerage": "  1.35 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Harwell Estates MHP-102 10 127 007 02 00",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "2_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "BG Land Developments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mobile Home",
+   "Address (from Property Tax Spreadsheet)": "154 LL Harwell Rd Gastonia NC 28056",
+   "Address (from Regrid or Google Maps)": "154 Ll Harwell Rd, Gastonia, NC 28056",
+   "lat": 35.193155,
+   "lng": -81.137627,
+   "Parcel_ID": "150872",
+   "County": "Gaston",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  189,330 ",
+   "MLS Acerage": "  11.58 ",
+   "Regrid Acerage": "  11.58 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Harwell Estates MHP-102 10 127 007 06 00",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "12_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Brookhill Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Brookhill Affordable + Parking",
+   "Address (from Property Tax Spreadsheet)": "2548 Remus Rd Charlotte",
+   "Address (from Regrid or Google Maps)": "2548 Remus Rd, Charlotte, NC 28203",
+   "lat": 35.207941,
+   "lng": -80.871638,
+   "Parcel_ID": "11905301",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  23,772,685 ",
+   "MLS Acerage": "  10.09 ",
+   "Regrid Acerage": "  10.08 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M6-403",
+   "Notes": "2023 Original: $25,700,200 Taxable Value; $188,510.97 Due",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "5_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Brookhill Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Brookhill Ampitheatre",
+   "Address (from Property Tax Spreadsheet)": "494 Remount Rd Charlotte",
+   "Address (from Regrid or Google Maps)": "494 Remount Rd, Charlotte, NC 28203",
+   "lat": 35.207434,
+   "lng": -80.871228,
+   "Parcel_ID": "11905406A",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  21,386,092 ",
+   "MLS Acerage": "  7.78 ",
+   "Regrid Acerage": "  7.77 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M6-403",
+   "Notes": "2023 Original: $23,120,100 Taxable Value; $169,585.93 Due",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "11905406A",
+   "Edited Address": "494 Remount Rd, Charlotte, NC 28203",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "13_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Brookhill Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Brookhill THC + Affordable",
+   "Address (from Property Tax Spreadsheet)": "600 Remount Rd Charlotte 28203",
+   "Address (from Regrid or Google Maps)": "600 Remount Rd, Charlotte, NC 28203",
+   "lat":35.208755 ,
+   "lng":-80.873149 ,
+   "Parcel_ID": "11905202",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  11,913,630 ",
+   "MLS Acerage": "  5.39 ",
+   "Regrid Acerage": "  5.39 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M6-403",
+   "Notes": "2023 Original: $12,879,600 Taxable Value; $94,471.87 Due",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "4_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Brookhill Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Brookhill Container Homes + Mixed Use",
+   "Address (from Property Tax Spreadsheet)": "Brookhill Rd Charlotte",
+   "Address (from Regrid or Google Maps)": "Brookhill Rd, Charlotte, NC 28203",
+   "lat": 35.2098198 ,
+   "lng":-80.8703102, 
+   "Parcel_ID": "11906102",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  19,817,755 ",
+   "MLS Acerage": "  -   ",
+   "Regrid Acerage": "  -   ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M6-403",
+   "Notes": "2023 Original: $21,424,600 Taxable Value; $157,149.44 Due",
+   "Questions & Concerns": "Same parcel as row 13",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "6_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Brookhill Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Brookhill Container Food District",
+   "Address (from Property Tax Spreadsheet)": "Remus Rd Charlotte",
+   "Address (from Regrid or Google Maps)": "Remus Rd, Charlotte, NC 28203",
+   "lat": 35.2083282 ,
+   "lng":-80.8705916, 
+   "Parcel_ID": "11905501A",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  14,854,900 ",
+   "MLS Acerage": "  -   ",
+   "Regrid Acerage": "  -   ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M6-403",
+   "Notes": "No 2023 bill due per assessor Alissa Bates 12/13/2023",
+   "Questions & Concerns": "Same parcel as row 6",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "14_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Crescent Village, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Nantz Rd. Homes + Pickleball",
+   "Address (from Property Tax Spreadsheet)": "18201 Nantz Road Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "18201 Nantz Rd, Cornelius, NC 28031",
+   "lat": 35.4613567 ,
+   "lng":-80.8981218, 
+   "Parcel_ID": "00105311",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  2,723,900 ",
+   "MLS Acerage": "  3.67 ",
+   "Regrid Acerage": "  3.67 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "15_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Crescent Village, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Nantz Rd. Land + Dock",
+   "Address (from Property Tax Spreadsheet)": "18339 Nantz Rd Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "18339 Nantz Rd, Cornelius, NC 28031",
+   "lat": 35.4619439 ,
+   "lng":-80.8977314,   
+   "Parcel_ID": "00105310",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  666,700 ",
+   "MLS Acerage": "  0.99 ",
+   "Regrid Acerage": "  0.99 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "17_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Crescent Village, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Nantz Rd. Land + Dock",
+   "Address (from Property Tax Spreadsheet)": "18341 Nantz Rd Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "18341 Nantz Rd, Cornelius, NC 28031",
+   "lat": 35.461977 ,
+   "lng": -80.897705,   
+   "Parcel_ID": "00105309",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  662,500 ",
+   "MLS Acerage": "  1.52 ",
+   "Regrid Acerage": "  1.52 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "16_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Crescent Village, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Nantz Rd. Grass Parking",
+   "Address (from Property Tax Spreadsheet)": "Nantz Rd Cornelius",
+   "Address (from Regrid or Google Maps)": "Nantz Rd, Cornelius, NC 28031",
+   "lat": 35.4641899 ,
+   "lng": -80.8968606,   
+   "Parcel_ID": "00105326",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  437,100 ",
+   "MLS Acerage": "  1.73 ",
+   "Regrid Acerage": "  1.73 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "18_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "GBA Liverpool Holdings, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "The Garage",
+   "Address (from Property Tax Spreadsheet)": "19505 Liverpool PY Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "19505 Liverpool Pkwy, Cornelius, NC 28031",
+    "lat": 35.4795831 ,
+   "lng": -80.879591,  
+   "Parcel_ID": "00527114",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Corporate",
+   "2023 Value": "  1,690,500 ",
+   "MLS Acerage": "  1.25 ",
+   "Regrid Acerage": "  1.25 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L7 M27-609",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "19_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "GBA West Franklin, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "The PITCH",
+   "Address (from Property Tax Spreadsheet)": "462 W Franklin St Chapel Hill NC 27516",
+   "Address (from Regrid or Google Maps)": "462 W Franklin St, Chapel Hill, NC 27516",
+   "lat": 35.9105855 ,
+   "lng": -79.0628675, 
+   "Parcel_ID": "9788162398.001",
+   "County": "Orange",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Associates",
+   "2023 Value": "  1,451,900 ",
+   "MLS Acerage": " < 1 ",
+   "Regrid Acerage": "  0.41 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "A 462 W Franklin P58/111",
+   "Notes": "",
+   "Questions & Concerns": "MLS says <1 for acerage",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "21_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions At North Meck, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426, 
+   "Parcel_ID": "01910101",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  200,200 ",
+   "MLS Acerage": "  2.86 ",
+   "Regrid Acerage": "  2.85 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "20_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions At North Meck, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426, 
+   "Parcel_ID": "01910107",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  156,900 ",
+   "MLS Acerage": "  2.88 ",
+   "Regrid Acerage": "  2.88 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": " ",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "22_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions At North Meck, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426,
+   "Parcel_ID": "01910119",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  158,900 ",
+   "MLS Acerage": "  1.92 ",
+   "Regrid Acerage": "  1.92 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "26_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions of Apex, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Apex Landfill",
+   "Address (from Property Tax Spreadsheet)": "0 Mosley Ave",
+   "Address (from Regrid or Google Maps)": "0 Mosley Ave, Apex, NC 27539",
+   "lat": 35.6859428,
+   "lng": -78.8357668,
+   "Parcel_ID": "0740 64 8548 000",
+   "County": "Wake",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  21,060 ",
+   "MLS Acerage": "  0.27 ",
+   "Regrid Acerage": "  0.29 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": ".27 acres TRA S/PT Stewart Buwoodel Unhwy 55",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "Could not find a parcel id ",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "25_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions of Apex, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Apex Landfill",
+   "Address (from Property Tax Spreadsheet)": "0 Old Smithfield Rd",
+   "Address (from Regrid or Google Maps)": "0 Old Smithfield Rd, Apex, NC 27539",
+   "lat": 35.6841081,
+   "lng": -78.8373034,
+   "Parcel_ID": "0740033394310440216",
+   "County": "Wake",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  30,056 ",
+   "MLS Acerage": "  0.69 ",
+   "Regrid Acerage": "  0.67 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": ".69 acres TRA G/PT Stewart Buwoodel Unhwy 55",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "0740033394310440216",
+   "Edited Address": "0 Old Smithfield Rd, Apex, NC 27539",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "23_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions of Apex, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Apex Landfill",
+   "Address (from Property Tax Spreadsheet)": "0 Technology Dr",
+   "Address (from Regrid or Google Maps)": "0 Technology Dr, Apex, NC 27539",
+   "lat": 35.691302,
+   "lng": -78.8402555,
+   "Parcel_ID": "0740 55 8687 000",
+   "County": "Wake",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  4,406,530 ",
+   "MLS Acerage": "  50.58 ",
+   "Regrid Acerage": "  50.58 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "TRA & Hwy 55 C & D Lndfll LLC BuProp",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "Could not find a parcel id ",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "24_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions of Apex, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Apex Landfill",
+   "Address (from Property Tax Spreadsheet)": "5940 Old Smithfield Rd",
+   "Address (from Regrid or Google Maps)": "5940 Old Smithfield Rd, Apex, NC 27539",
+   "lat": 35.6847473,
+   "lng": -78.8391655,
+   "Parcel_ID": "0740 44 8719 000",
+   "County": "Wake",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  382,598 ",
+   "MLS Acerage": "  111.63 ",
+   "Regrid Acerage": "  111.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "111.63 acres LO2 Stewart Buwoodel BM2002-01159 ",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "Could not find a parcel id ",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "29_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions Of Harrisburg Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Harrisburg Landfill",
+   "Address (from Property Tax Spreadsheet)": "1828 Mulberry Rd Concord NC 28025",
+   "Address (from Regrid or Google Maps)": "1828 Mulberry Rd, Concord, NC 28025",
+   "lat": 35.333266,
+   "lng": -80.606717,
+   "Parcel_ID": "5527 19 0894 0000",
+   "County": "Cabarrus",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  583,030 ",
+   "MLS Acerage": "  34.43 ",
+   "Regrid Acerage": "  35.26 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "34.43 acres East Side Mulberry Rd ",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "30_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions Of Harrisburg Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Harrisburg Landfill",
+   "Address (from Property Tax Spreadsheet)": "1832 Mulberry Rd Concord, NC 28025",
+   "Address (from Regrid or Google Maps)": "1832 Mulberry Rd, Concord, NC 28025",
+   "lat": 35.3332444,
+   "lng": -80.6071026,
+   "Parcel_ID": "5528 11 8222 0000",
+   "County": "Cabarrus",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  2,048,950 ",
+   "MLS Acerage": "  104.81 ",
+   "Regrid Acerage": "  105.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "104.81 acres Coddle Creek ",
+   "Notes": "Street address was 1850 Mulberry Rd in 2023",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "27_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions Of Harrisburg Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Harrisburg Landfill",
+   "Address (from Property Tax Spreadsheet)": "1840 Mulberry Rd Concord NC 28025",
+   "Address (from Regrid or Google Maps)": "1840 Mulberry Rd, Concord, NC 28025",
+   "lat": 35.3332512,
+   "lng": -80.6071191,
+   "Parcel_ID": "5527 37 3956 0000",
+   "County": "Cabarrus",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  342,820 ",
+   "MLS Acerage": "  68.69 ",
+   "Regrid Acerage": "  66.79 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "68.69 acres Rocky River not Adj ",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "28_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions Of Harrisburg Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Harrisburg Landfill",
+   "Address (from Property Tax Spreadsheet)": "2100 Speedrail Ct Concord NC 28025",
+   "Address (from Regrid or Google Maps)": "2100 Speedrail Ct, Concord, NC 28025",
+   "lat": 35.337513,
+   "lng": -80.612593,
+   "Parcel_ID": "5528 01 3537 0000",
+   "County": "Cabarrus",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Corporate",
+   "2023 Value": "  1,577,270 ",
+   "MLS Acerage": "  67.04 ",
+   "Regrid Acerage": "  65.14 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "(Airgas) 67.04 acres NE Side Speedrail Ct ",
+   "Notes": "Suite has been updated 03/06",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "47_Real Property",
+   "Property_ID": "NML_North Meck Landfill House_Mecklenburg_11743 Trails End Ln Mecklenburg_01934118",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill House",
+   "Address (from Property Tax Spreadsheet)": "11743 Trails End Ln Mecklenburg",
+   "Address (from Regrid or Google Maps)": "11743 Trails End Ln, Huntersville, NC 28078",
+   "lat": 35.3872493,
+   "lng": -80.8137147,
+   "Parcel_ID": "01934118",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  1,314,110 ",
+   "MLS Acerage": "  14.71 ",
+   "Regrid Acerage": "  13.93 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "PTR 1&2 M25-912",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "48_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_12539 Wildlife Ln Mecklenburg_01918135",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "12539 Wildlife Ln Mecklenburg",
+   "Address (from Regrid or Google Maps)": "12539 Wildlife Ln, Uninc, NC 28078",
+   "lat": 35.3968101,
+   "lng": -80.8076175,
+   "Parcel_ID": "01918135",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  886,400 ",
+   "MLS Acerage": "  18.40 ",
+   "Regrid Acerage": "  18.39 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "37_Real Property",
+   "Property_ID": "NML_North Meck Landfill House_Mecklenburg_15018 Holbrooks Rd; Huntersville, NC 28078 (Turner) Mecklenburg_01910115",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill House",
+   "Address (from Property Tax Spreadsheet)": "15018 Holbrooks Rd; Huntersville, NC 28078 (Turner) Mecklenburg",
+   "Address (from Regrid or Google Maps)": "15018 Holbrooks Rd, Huntersville, NC 28078",
+   "lat": 35.4021205,
+   "lng": -80.8226547,
+   "Parcel_ID": "01910115",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  373,600 ",
+   "MLS Acerage": "  1.05 ",
+   "Regrid Acerage": "  1.05 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "43_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_15100 Holbrooks Rd Mecklenburg_01910113",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "15100 Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "15100 Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.4023009,
+   "lng": -80.8215415,
+   "Parcel_ID": "01910113",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  417,800 ",
+   "MLS Acerage": "  6.04 ",
+   "Regrid Acerage": "  6.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "42_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_15105 Holbrooks Rd Mecklenburg_01910111",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "15105 Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "15105 Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.4023636,
+   "lng": -80.8220616,
+   "Parcel_ID": "01910111",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  141,100 ",
+   "MLS Acerage": "  1.26 ",
+   "Regrid Acerage": "  1.25 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "39_Real Property",
+   "Property_ID": "NML_North Meck Landfill House_Mecklenburg_15118 Holbrooks Rd Mecklenburg_01910110",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill House",
+   "Address (from Property Tax Spreadsheet)": "15118 Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "15118 Holbrooks Rd, Huntersville, NC 28078",
+   "lat": 35.4023639,
+   "lng": -80.8213017,
+   "Parcel_ID": "01910110",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  100,200 ",
+   "MLS Acerage": "  0.32 ",
+   "Regrid Acerage": "  0.32 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "36_Real Property",
+   "Property_ID": "NML_North Meck Landfill MRF_Mecklenburg_15120 Holbrooks Rd Mecklenburg_01910109",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill MRF",
+   "Address (from Property Tax Spreadsheet)": "15120 Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "15120 Holbrooks Rd, Huntersville, NC 28078",
+   "lat": 35.4023709,
+   "lng": -80.8212751,
+   "Parcel_ID": "01910109",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  3,523,100 ",
+   "MLS Acerage": "  13.49 ",
+   "Regrid Acerage": "  13.48 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L1 M70-107",
+   "Notes": "Same parcel ID, but different Legal Desc & $$ 2022 v 2023; Okay per Cheryl",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "32_Real Property",
+   "Property_ID": "NML_North Meck Landfill Main_Mecklenburg_15300 Holbrooks Rd Huntersville NC 28078_01910102",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Main",
+   "Address (from Property Tax Spreadsheet)": "15300 Holbrooks Rd Huntersville NC 28078",
+   "Address (from Regrid or Google Maps)": "15300 Holbrooks Rd, Huntersville, NC 28078",
+   "lat": 35.4018724,
+   "lng": -80.8186465,
+   "Parcel_ID": "01910102",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  2,818,800 ",
+   "MLS Acerage": "  120.75 ",
+   "Regrid Acerage": "  120.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L2 M70-107",
+   "Notes": " ",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "34_Real Property",
+   "Property_ID": "NML_Lakeview Property GWS Titan Metal_Mecklenburg_5600 Lakeview Rd Charlotte NC 28269_03733305",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "Lakeview Property GWS Titan Metal",
+   "Address (from Property Tax Spreadsheet)": "5600 Lakeview Rd Charlotte NC 28269",
+   "Address (from Regrid or Google Maps)": "5600 Lakeview Rd, Charlotte, NC 28269",
+   "lat": 35.334025,
+   "lng": -80.846804,
+   "Parcel_ID": "03733305",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Associates",
+   "2023 Value": "  1,705,800 ",
+   "MLS Acerage": "  8.94 ",
+   "Regrid Acerage": "  8.94 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "45_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Chester County House",
+   "Address (from Property Tax Spreadsheet)": "From 59-77",
+   "Address (from Regrid or Google Maps)": "735 Sitton Rd, Chester, SC 29706",
+   "lat": 34.6856763,
+   "lng": -81.2126117,
+   "Parcel_ID": "070-00-00-071-000",
+   "County": "Chester",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  1,339 ",
+   "MLS Acerage": "  10.00 ",
+   "Regrid Acerage": "  0.76 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "10 Acres",
+   "Notes": "2022 Bill not located",
+   "Questions & Concerns": "Potentially sold; regrid says owner is LYLES JAMES R-ETAL",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "46_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Chester County Land",
+   "Address (from Property Tax Spreadsheet)": "From 70-54",
+   "Address (from Regrid or Google Maps)": "1076 Ashford Rd, Chester, SC 29706",
+   "lat": 34.6629137,
+   "lng": -81.2347175,
+   "Parcel_ID": "0700000055000",
+   "County": "Chester",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  7,710 ",
+   "MLS Acerage": "  25.70 ",
+   "Regrid Acerage": "  148.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "25.70 acres",
+   "Notes": "2022 Bill not located",
+   "Questions & Concerns": "Potentially sold; regrid says owner is CROYLE EUGENE D",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "38_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_Holbrooks Rd Huntersville_01910116",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Huntersville",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Huntersville, NC 28078",
+   "lat": 35.4000438,
+   "lng": -80.8267925,
+   "Parcel_ID": "01910116",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  1,773,700 ",
+   "MLS Acerage": "  37.55 ",
+   "Regrid Acerage": "  37.53 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "31_Real Property",
+   "Property_ID": "NML_North Meck Landfill_Mecklenburg_Holbrooks Rd Huntersville_01918166",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Huntersville",
+   "Address (from Regrid or Google Maps)": "",
+   "lat": 35.4000438,
+   "lng": -80.8267925,
+   "Parcel_ID": "01918166",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": " ? ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M67-955",
+   "Notes": "No bill for 2023 per tax assessor Alissa Bates",
+   "Questions & Concerns": "Does not show up in regrid or property tax spreadsheet",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "41_Real Property",
+   "Property_ID": "NML_North Meck Landfill_Mecklenburg_Holbrooks Rd Huntersville_01918167",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Huntersville",
+   "Address (from Regrid or Google Maps)": "",
+   "lat": 35.4000438,
+   "lng": -80.8267925,
+   "Parcel_ID": "01918167",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": " ? ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M67-955",
+   "Notes": "No bill for 2023 per tax assessor Alissa Bates",
+   "Questions & Concerns": "Does not show up in regrid",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "40_Real Property",
+   "Property_ID": "NML_North Meck Landfill_Mecklenburg_Holbrooks Rd Huntersville_01934119",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Huntersville",
+   "Address (from Regrid or Google Maps)": "",
+   "lat": 35.4000438,
+   "lng": -80.8267925,
+   "Parcel_ID": "01934119",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  -   ",
+   "MLS Acerage": " ? ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "M67-955",
+   "Notes": "No bill for 2023 per tax assessor Alissa Bates",
+   "Questions & Concerns": "Don't see this parcel ID in regrid",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "33_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_Holbrooks Rd Mecklenburg_01910105",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426,
+   "Parcel_ID": "01910105",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  1,308,600 ",
+   "MLS Acerage": "  19.41 ",
+   "Regrid Acerage": "  19.39 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "49_Real Property",
+   "Property_ID": "NML_North Meck Landfill Land_Mecklenburg_Holbrooks Rd Mecklenburg_01910114",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill Land",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426,
+   "Parcel_ID": "01910114",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  134,700 ",
+   "MLS Acerage": "  1.21 ",
+   "Regrid Acerage": "  1.20 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "44_Real Property",
+   "Property_ID": "NML_North Meck Landfill House_Mecklenburg_Holbrooks Rd Mecklenburg_01910118",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "NML",
+   "Total Category": "",
+   "Description": "North Meck Landfill House",
+   "Address (from Property Tax Spreadsheet)": "Holbrooks Rd Mecklenburg",
+   "Address (from Regrid or Google Maps)": "Holbrooks Rd, Uninc, NC 28078",
+   "lat": 35.409216,
+   "lng": -80.847426,
+   "Parcel_ID": "01910118",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  46,600 ",
+   "MLS Acerage": "  0.24 ",
+   "Regrid Acerage": "  0.24 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "35_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Greenway Waste Solutions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Lakeview Property Titan Metal",
+   "Address (from Property Tax Spreadsheet)": "Statesville Rd Charlotte",
+   "Address (from Regrid or Google Maps)": "Statesville Rd, Charlotte, NC 28269",
+    "lat":35.3471523,
+   "lng": -80.8413613,
+   "Parcel_ID": "03733306",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Associates",
+   "2023 Value": "  256,500 ",
+   "MLS Acerage": "  1.52 ",
+   "Regrid Acerage": "  1.52 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P1 M28-871",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "74_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Home",
+   "Address (from Property Tax Spreadsheet)": "10112 Mount Holly Rd Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "10112 Mount Holly Rd, Charlotte, NC 28214",
+   "lat":35.293822,
+   "lng": -80.9733732,
+   "Parcel_ID": "03109205",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.88 ",
+   "Regrid Acerage": "  0.87 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L7&P6 B2 M12-369",
+   "Notes": "PAID BY OWNER 2021 - GBA does not own - do not pay",
+   "Questions & Concerns": "Potentially sold; regrid says owner is JAMES ROBERT III BARNES",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "73_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Home",
+   "Address (from Property Tax Spreadsheet)": "10144 Mount Holly Rd Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "10144 Mount Holly Rd, Charlotte, NC 28214",
+   "lat":35.2947115,
+   "lng":-80.974644,
+   "Parcel_ID": "03109201",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.46 ",
+   "Regrid Acerage": "  0.45 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L11 B2 M12-369",
+   "Notes": "PAID BY OWNER 2021 - GBA does not own - do not pay",
+   "Questions & Concerns": "Potentially sold; regrid says owner is IHEANYI ONWUBIKO",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "79_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Chill Fire??",
+   "Address (from Property Tax Spreadsheet)": "121 Cross Center Rd",
+   "Address (from Regrid or Google Maps)": "",
+   "lat": 35.4451916,
+   "lng":-80.9962461,
+   "Parcel_ID": "3205191-2016",
+   "County": "",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "(SAW - Chillfire Computer)",
+   "Notes": "",
+   "Questions & Concerns": "Is this referencing 121 179 Cross Center Rd, Lowesville, NC 28037; Does not show up in property tax spreadsheet",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "72_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Land",
+   "Address (from Property Tax Spreadsheet)": "1304 Stoneyridge Dr Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1304 Stoneyridge Dr, Charlotte, NC 28214",
+   "lat": 35.2943226,
+   "lng":-80.9720885,
+   "Parcel_ID": "03105139",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  90,000 ",
+   "MLS Acerage": "  0.43 ",
+   "Regrid Acerage": "  0.43 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L5 B1 M12 369",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "68_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Lakeside Business Park",
+   "Address (from Property Tax Spreadsheet)": "156 Raceway Dr Unit A & B",
+   "Address (from Regrid or Google Maps)": "156 Raceway Dr, Mooresville, NC 28117",
+   "lat": 35.5887519,
+   "lng":-80.8706501,
+   "Parcel_ID": "4647348348.000",
+   "County": "Iredell",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Office",
+   "2023 Value": "  1,229,630 ",
+   "MLS Acerage": "  1.36 ",
+   "Regrid Acerage": "  1.36 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L15 Lakeside Park PH 5 PB ",
+   "Notes": " Smith (42%) in Feb",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "78_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Land",
+   "Address (from Property Tax Spreadsheet)": "1700 Stoneyridge Dr Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1700 Stoneyridge Dr, Charlotte, NC 28214",
+   "lat": 35.29756,
+   "lng":-80.967862,
+   "Parcel_ID": "03130194",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  99,000 ",
+   "MLS Acerage": "  0.82 ",
+   "Regrid Acerage": "  0.82 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L21 B1 M12-367",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "75_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Home",
+   "Address (from Property Tax Spreadsheet)": "1710 Stoneyridge Dr Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1710 Stoneyridge Dr, Charlotte, NC 28214",
+   "lat": 35.2977905,
+   "lng":-80.966835,
+   "Parcel_ID": "03130193",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  368,100 ",
+   "MLS Acerage": "  0.43 ",
+   "Regrid Acerage": "  0.43 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L22 B1 M12-367",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "76_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Land",
+   "Address (from Property Tax Spreadsheet)": "1718 Stoneyridge Dr Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1718 Stoneyridge Dr, Charlotte, NC 28214",
+   "lat": 35.2977442,
+   "lng":-80.9676598,
+   "Parcel_ID": "03130192",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  90,000 ",
+   "MLS Acerage": "  0.46 ",
+   "Regrid Acerage": "  0.46 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L23 B1 M12-367",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "64_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Griffin Building Main",
+   "Address (from Property Tax Spreadsheet)": "19109 W Catawba Av Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "19109 W Catawba Ave, Cornelius, NC 28031",
+   "lat": 35.4738931,
+   "lng":-80.8919154,
+   "Parcel_ID": "00147117",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Office",
+   "2023 Value": "  3,474,600 ",
+   "MLS Acerage": "  1.52 ",
+   "Regrid Acerage": "  1.51 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "30%",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "63_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Griffin Building Parking Lot",
+   "Address (from Property Tax Spreadsheet)": "19109 W Catawba Ave Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "West Catawba Av, Cornelius, NC 28031",
+   "Parcel_ID": "00147112",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  282,300 ",
+   "MLS Acerage": "  0.37 ",
+   "Regrid Acerage": "  0.37 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "30%",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "77_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Union Baptist Church",
+   "Address (from Property Tax Spreadsheet)": "232 Car Farm Rd; Lincolnton, NC 28092  (Was Hwy 321, now GBA; Union Baptist Church)",
+   "Address (from Regrid or Google Maps)": "232 Car Farm Rd, Lincolnton, NC 28092",
+   "Parcel_ID": "00822",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  627,613 ",
+   "MLS Acerage": "  29.95 ",
+   "Regrid Acerage": "  29.94 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "29.954 acres House 3.372 New Life",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "65_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Sebastian Williams House",
+   "Address (from Property Tax Spreadsheet)": "610 N Pine St Charlotte NC 28202",
+   "Address (from Regrid or Google Maps)": "610 N Pine St, Charlotte, NC 28202",
+   "Parcel_ID": "356-09-02-0218",
+   "County": "Horry",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  700,000 ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Mar. Vista Grande HPR Unit 1012 PH I",
+   "Notes": "",
+   "Questions & Concerns": "Potentially sold; regrid says owner is SEBASTIAN CAIN WILLIAMS",
+   "Edited Parcel ID": "7803114",
+   "Edited Address": "610 N Pine St, Charlotte, NC 28202",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "66_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mar Vista Condos",
+   "Address (from Property Tax Spreadsheet)": "7525 Royal Bliss Ct Denver NC 28037",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":35.545229,
+   "lng":-81.032022,
+   "Parcel_ID": "356-09-02-0194",
+   "County": "Horry",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  730,000 ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Mar Vista Grande HPR Unit 1013 PH I",
+   "Notes": "sold 11/1/22",
+   "Questions & Concerns": "Same as row 85; Did you mean to put 356-09-02-0218 as the parcel ID?",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "address shows up as the parcel id ",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "1_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "",
+   "Address (from Property Tax Spreadsheet)": "Cross Center Rd #13",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":34.6449785,
+   "lng":-78.7111098,
+   "Parcel_ID": "4602-04-52-2249",
+   "County": "",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  1.09 ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "1.09 acres ",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "62_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "New Royal Bliss ",
+   "Address (from Property Tax Spreadsheet)": "H M Junker Dr Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "19149 West Catawba Av, Cornelius, NC 28031",
+   "lat":35.4741008,
+   "lng":-80.8916263,
+   "Parcel_ID": "00147124",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  850,600 ",
+   "MLS Acerage": "  2.95 ",
+   "Regrid Acerage": "  2.96 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L14 U/M",
+   "Notes": "",
+   "Questions & Concerns": "Shouldn't address be 19149 West Catawba Av, Cornelius, NC 28031",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "parcel id shows up to a different address: 20607 Harbor View Dr\n",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "70_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Shoppes at Waterside Land",
+   "Address (from Property Tax Spreadsheet)": "Jones LD Vac Hwy 16",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":35.4201949,
+   "lng":-80.6016596,
+   "Parcel_ID": "4602-04-53-6142",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.24 ",
+   "Regrid Acerage": "  0.25 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.24 acres  Jones LD  Vac Hwy 16",
+   "Notes": "",
+   "Questions & Concerns": "Shouldn't address be 7421 Nc 73 Hwy, Denver, NC 28037; MLS and regrid say parcel ID is 86704",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "2_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Shoppes at Waterside Land",
+   "Address (from Property Tax Spreadsheet)": "NC 73 Hwy",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":35.35712900142361,
+   "lng":-80.22294838641281,
+   "Parcel_ID": "4302-04-62-1611",
+   "County": "Lincoln",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.26 ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": ".262 acres ",
+   "Notes": "",
+   "Questions & Concerns": "This is just a guess based on address name: https://app.regrid.com/us/nc/lincoln/catawba-springs#p=/us/nc/lincoln/catawba-springs/43941&t=property. Could not find parcel id in regrid / property tax spreadsheet. Regrid says parcel ID is 74815 and owner is WATERSIDE CROSSING MASTER. Or is it this parcel ID: 85031, with owner beingTHE SHOPPES AT WATERSIDE",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "could not find an address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "69_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Shoppes at Waterside",
+   "Address (from Property Tax Spreadsheet)": "Waterside Crossing Bl #10",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":35.4412497,
+   "lng":-80.9958639,
+   "Parcel_ID": "4602-04-51-2895",
+   "County": "",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  1.58 ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "1.58 acres ",
+   "Notes": "sold",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "71_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Shoppes at Waterside",
+   "Address (from Property Tax Spreadsheet)": "Waterside Loop Rd #7 Lot",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":35.443287,
+   "lng":-80.997726,
+   "Parcel_ID": "4602-00-41-5550",
+   "County": "",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  2.86 ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "2.86 acres ",
+   "Notes": "??",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "could not find an address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "67_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Acquisitions, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "",
+   "Address (from Property Tax Spreadsheet)": "",
+   "Address (from Regrid or Google Maps)": "",
+   "Parcel_ID": "155804-04-0001",
+   "County": "Horry",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Unit 1012 Mar. Vista 14414-05-263",
+   "Notes": "Sold 11/1/22",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "1_Tire Stores",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Auto Centers, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mavis Tire",
+   "Address (from Property Tax Spreadsheet)": "702 East Main St",
+   "Address (from Regrid or Google Maps)": "702 E Main St, Lincolnton, NC 28092",
+    "lat":35.4742101,
+   "lng": -81.2478807,
+   "Parcel_ID": "17839",
+   "County": "Lincoln",
+   "Property Type": "Tire Stores",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  1,336,722 ",
+   "MLS Acerage": "  1.61 ",
+   "Regrid Acerage": "  1.52 ",
+   "TBA": "  4,100 ",
+   "GLA": "  510 ",
+   "Load Factor": "30%",
+   "Details": "702 E Main St",
+   "Notes": "paid by Mavis, sold 1/23",
+   "Questions & Concerns": "Potentially sold; regrid says owner is SAIB BILAL",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "61_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill Mark Turner House",
+   "Address (from Property Tax Spreadsheet)": "2595 Norseman Rd",
+   "Address (from Regrid or Google Maps)": "",
+   "lat":34.6636172,
+   "lng": -80.59325,
+   "Parcel_ID": "0099-00-049.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  142,294 ",
+   "MLS Acerage": "  28.00 ",
+   "Regrid Acerage": "  25.49 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "28.00 Acres  DB 443 102",
+   "Notes": "",
+   "Questions & Concerns": "Lancaster County GIS says 28 acres; I do not have access to SC MLS",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "60_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "3772 Mining Road",
+   "Address (from Regrid or Google Maps)": "N/O Hwy 36 Belk Place, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-039.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  167,610 ",
+   "MLS Acerage": "  112.56 ",
+   "Regrid Acerage": "  111.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "112.56 acres DB 0245 0303",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "50_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Duckwood Rd",
+   "Address (from Regrid or Google Maps)": "Duckwood Rd, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-002.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  22,570 ",
+   "MLS Acerage": "  185.00 ",
+   "Regrid Acerage": "  182.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "185 Acres  DB 1083 100",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "53_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "E/O Hwy 364",
+   "Address (from Regrid or Google Maps)": "E/O Hwy 364, Heath Springs, SC 29058",
+   "Parcel_ID": "0098-00-038.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  1,220 ",
+   "MLS Acerage": "  10.00 ",
+   "Regrid Acerage": "  8.32 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "10.00 acres DB 443 102",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "55_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Flat Creek Road",
+   "Address (from Regrid or Google Maps)": "Hwy 903, Heath Springs, SC 29058",
+   "Parcel_ID": "0099-00-055.01",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  272 ",
+   "MLS Acerage": "  2.23 ",
+   "Regrid Acerage": "  1.90 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "2.23 acres  DB 443 102",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "58_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Mineral Mining Rd",
+   "Address (from Regrid or Google Maps)": "Hwy 86, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-037.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  91,300 ",
+   "MLS Acerage": "  26.64 ",
+   "Regrid Acerage": "  32.52 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "26.64 acres DB 555 188",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "56_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Mining Rd",
+   "Address (from Regrid or Google Maps)": "W/O Hwy 204, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-036.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  19,862 ",
+   "MLS Acerage": "  162.80 ",
+   "Regrid Acerage": "  151.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "162.80 acres  DB 0245 0303",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "57_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Mining Road",
+   "Address (from Regrid or Google Maps)": "N/O Hwy 86, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-036.02",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  14,145 ",
+   "MLS Acerage": "  115.94 ",
+   "Regrid Acerage": "  118.00 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "115.94 acres  DB P014 0003",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "51_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "N/O Hwy 86",
+   "Address (from Regrid or Google Maps)": "N/O Hwy 86, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-027.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  4,880 ",
+   "MLS Acerage": "  40.00 ",
+   "Regrid Acerage": "  39.96 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "40 acres DB 381 290",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "59_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "N/O Hwy 86",
+   "Address (from Regrid or Google Maps)": "N/O Hwy 86, Heath Springs, SC 29058",
+   "Parcel_ID": "0098-00-040.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  1,708 ",
+   "MLS Acerage": "  14.00 ",
+   "Regrid Acerage": "  11.37 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "14.00 acres DB 319 143",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "54_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Norseman Rd",
+   "Address (from Regrid or Google Maps)": "Hwy 364, Heath Springs, SC 29067",
+   "Parcel_ID": "0099-00-055.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  4,974 ",
+   "MLS Acerage": "  40.77 ",
+   "Regrid Acerage": "  50.69 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "40.77 acres  DB 443 102",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "52_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Enterprises, Inc",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mining Rd Landfill",
+   "Address (from Property Tax Spreadsheet)": "Off Hwy 86",
+   "Address (from Regrid or Google Maps)": "Off Hwy 86, Heath Springs, SC 29067",
+   "Parcel_ID": "0098-00-035.00",
+   "County": "Lancaster",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  162,500 ",
+   "MLS Acerage": "  92.74 ",
+   "Regrid Acerage": "  84.06 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "92.74 acres DB H013 0155",
+   "Notes": " ",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "81_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Family Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Westwood Reserve",
+   "Address (from Property Tax Spreadsheet)": "5500 Beatties Ford Rd Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "5500 Beatties Ford Rd, Charlotte, NC 28216",
+   "Parcel_ID": "03737111",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  112,800 ",
+   "MLS Acerage": "  0.61 ",
+   "Regrid Acerage": "  0.61 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P5 B1 M3-654",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "80_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Family Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Westwood Reserve",
+   "Address (from Property Tax Spreadsheet)": "5508 Beatties Ford Rd Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "5508 Beatties Ford Rd, Charlotte, NC 28216",
+   "Parcel_ID": "03737110",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  2,073,000 ",
+   "MLS Acerage": "  17.63 ",
+   "Regrid Acerage": "  17.62 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P4 & 5 B1 M3-654",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "84_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Family Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Westwood Reserve",
+   "Address (from Property Tax Spreadsheet)": "5532 Beatties Ford Rd Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "5532 Beatties Ford Rd, Charlotte, NC 28216",
+   "Parcel_ID": "03737109",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  235,700 ",
+   "MLS Acerage": "  0.43 ",
+   "Regrid Acerage": "  0.43 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "PTR 3 M3-654",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "83_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Family Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Westwood Reserve",
+   "Address (from Property Tax Spreadsheet)": "5604 Beatties Ford Rd Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "5540 Beatties Ford Rd, Charlotte, NC 28216",
+   "Parcel_ID": "03737108",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  2,170,700 ",
+   "MLS Acerage": "  17.31 ",
+   "Regrid Acerage": "  17.30 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "PTR 3 M3-654",
+   "Notes": "2022 Bill not located",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "82_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Family Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Westwood Reserve",
+   "Address (from Property Tax Spreadsheet)": "5614 Beatties Ford Rd Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "5614 Beatties Ford Rd, Charlotte, NC 28216",
+   "Parcel_ID": "03737107",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  243,000 ",
+   "MLS Acerage": "  1.11 ",
+   "Regrid Acerage": "  1.11 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "PTR3 M3-654",
+   "Notes": "2022 Bill not located",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "6_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Mosaic Village Holdings, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mosaic Village Parking Garage",
+   "Address (from Property Tax Spreadsheet)": "1601 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1601 W Trade St, Charlotte, NC 28208",
+   "Parcel_ID": "07101915",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Operational",
+   "2023 Value": "  6,089,700 ",
+   "MLS Acerage": "  1.61 ",
+   "Regrid Acerage": "  1.61 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P13-16 M722-591",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "7_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Mosaic Village Holdings, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mosaic Village Apartments",
+   "Address (from Property Tax Spreadsheet)": "1635 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1635 W Trade St, Charlotte, NC 28216",
+   "Parcel_ID": "07101917",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  18,523,600 ",
+   "MLS Acerage": "  0.90 ",
+   "Regrid Acerage": "  0.90 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "NA",
+   "Notes": "2023 Bill pulled online 10.24.2023; Sent to Alma",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No parcel ID appears when searching address",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "5_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Mosaic Village Holdings, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mosaic Village",
+   "Address (from Property Tax Spreadsheet)": "Duckworth Av Charlotte",
+   "Address (from Regrid or Google Maps)": "Duckworth Av, Charlotte, NC 28208",
+   "Parcel_ID": "07101933",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Rental Housing",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.12 ",
+   "Regrid Acerage": "  0.12 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P2 B2 M3-400",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "4_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Mosaic Village, Inc.",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mosaic Village",
+   "Address (from Property Tax Spreadsheet)": "1601 Trade St Charlotte NC 28216",
+   "Address (from Regrid or Google Maps)": "",
+   "Parcel_ID": "0",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": " ? ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Business Personal Property",
+   "Notes": "Not to Kim; Goes directly to Alma",
+   "Questions & Concerns": "No parcel ID",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "No parcel id ",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "85_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Pace Drive Partners, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Sasser Restoration",
+   "Address (from Property Tax Spreadsheet)": "7237 Pace Dr Whitsett NC 273",
+   "Address (from Regrid or Google Maps)": "7237 Pace Dr, Whitsett, NC 27377",
+   "Parcel_ID": "0103477",
+   "County": "Guilford",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Corporate",
+   "2023 Value": "  3,974,800 ",
+   "MLS Acerage": "  11.90 ",
+   "Regrid Acerage": "  11.72 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "11.90 acres PB113-108 & PB 163-70 PL 113-108",
+   "Notes": "",
+   "Questions & Concerns": "Regrid says parcel ID is 8834524303",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "103_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7421 NC 73 HWY",
+   "Address (from Regrid or Google Maps)": "7421 Nc 73 Hwy, Denver, NC 28037",
+   "Parcel_ID": "86704",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  34,888 ",
+   "MLS Acerage": "  0.25 ",
+   "Regrid Acerage": "  0.25 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.247 acres Jones LD Vac Hwy 16",
+   "Notes": "",
+   "Questions & Concerns": "Duplicate; same parcel as row 89",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "95_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7490 Waterside Peak Dr # 301",
+   "Address (from Regrid or Google Maps)": "7490 Waterside Peak Dr # 301, Denver, NC 28037",
+   "Parcel_ID": "101735",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  216,390 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.04 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.036 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "94_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7492 Waterside Peak Dr # 302",
+   "Address (from Regrid or Google Maps)": "7492 Waterside Peak Dr# 302, Lowesville, NC 28037",
+   "Parcel_ID": "101736",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "92_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7494 Waterside Peak Dr # 303",
+   "Address (from Regrid or Google Maps)": "7494 Waterside Peak Dr # 303, Denver, NC 28037",
+   "Parcel_ID": "101737",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "89_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7496 Waterside Peak Dr # 304",
+   "Address (from Regrid or Google Maps)": "7496 Waterside Peak Dr # 304, Denver, NC 28037",
+   "Parcel_ID": "101738",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "91_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7498 Waterside Peak Dr # 305",
+   "Address (from Regrid or Google Maps)": "7498 Waterside Peak Dr # 305, Denver, NC 28037",
+   "Parcel_ID": "101739",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "90_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7500 Waterside Dr # 306",
+   "Address (from Regrid or Google Maps)": "7500 Waterside Peak Dr # 306, Denver, NC 28037",
+   "Parcel_ID": "101740",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "93_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7502 Waterside Peak Dr # 307",
+   "Address (from Regrid or Google Maps)": "7502 Waterside Peak Dr# 307, Lowesville, NC 28037",
+   "Parcel_ID": "101741",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "88_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7504 Waterside Peak Dr # 308",
+   "Address (from Regrid or Google Maps)": "7504 Waterside Peak Dr# 308, Lowesville, NC 28037",
+   "Parcel_ID": "101742",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  173,072 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.04 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.036 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "100_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7511 Royal Bliss Ct # 201",
+   "Address (from Regrid or Google Maps)": "7511 Royal Bliss Ct# 201, Lowesville, NC 28037",
+   "Parcel_ID": "101728",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  173,072 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.04 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.036 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "101_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7513  Royal Bliss Ct # 202",
+   "Address (from Regrid or Google Maps)": "7513 Royal Bliss Ct # 202, Denver, NC 28037",
+   "Parcel_ID": "101729",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "99_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7515 Royal Bliss Ct # 203",
+   "Address (from Regrid or Google Maps)": "7515 Royal Bliss Ct # 203, Denver, NC 28037",
+   "Parcel_ID": "101730",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "98_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7517 Royal Bliss Ct # 204",
+   "Address (from Regrid or Google Maps)": "7517 Royal Bliss Ct # 204, Denver, NC 28037",
+   "Parcel_ID": "101731",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  169,257 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "97_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7519 Royal Bliss Ct # 205",
+   "Address (from Regrid or Google Maps)": "7519 Royal Bliss Ct # 205, Denver, NC 28037",
+   "Parcel_ID": "101732",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  211,255 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "104_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7521 Royal Bliss Ct # 206",
+   "Address (from Regrid or Google Maps)": "7521 Royal Bliss Ct # 206, Denver, NC 28037",
+   "Parcel_ID": "101733",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  211,255 ",
+   "MLS Acerage": "  0.04 ",
+   "Regrid Acerage": "  0.03 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.034 acres Peak@Waterside Crossing",
+   "Notes": "-25.41",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "96_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside",
+   "Address (from Property Tax Spreadsheet)": "7525 Royal Bliss Ct # 207",
+   "Address (from Regrid or Google Maps)": "7525 Royal Bliss Ct # 207, Denver, NC 28037",
+   "Parcel_ID": "101734",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  335,136 ",
+   "MLS Acerage": "  0.07 ",
+   "Regrid Acerage": "  0.07 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.07 acres Peak@Waterside Crossing",
+   "Notes": "1405004",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "86_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside Royal Bliss Main",
+   "Address (from Property Tax Spreadsheet)": "7532 Royal Bliss Ct",
+   "Address (from Regrid or Google Maps)": "7532 Royal Bliss Ct, Denver, NC 28037",
+   "Parcel_ID": "101727",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  1,517,927 ",
+   "MLS Acerage": "  0.14 ",
+   "Regrid Acerage": "  0.14 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "0.136 acres Peak@Waterside Crossing",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "102_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside Royal Bliss Ct",
+   "Address (from Property Tax Spreadsheet)": "Royal Bliss Court",
+   "Address (from Regrid or Google Maps)": "Royal Bliss Ct, Lowesville, NC 28037",
+   "Parcel_ID": "101726",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.07 ",
+   "Regrid Acerage": "  0.07 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "87_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Peak At Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Peak at Waterside Parking Lot",
+   "Address (from Property Tax Spreadsheet)": "Waterside Loop Rd",
+   "Address (from Regrid or Google Maps)": "Waterside Loop Rd, Lowesville, NC 28037",
+   "Parcel_ID": "90348",
+   "County": "Lincoln",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  24 ",
+   "MLS Acerage": "  2.10 ",
+   "Regrid Acerage": "  2.11 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "2.110 acres Common Element Peak",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "108_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "10315 South Ford Rd Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "10315 South Ford Rd, Charlotte, NC 28214",
+   "Parcel_ID": "03110335",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.72 ",
+   "Regrid Acerage": "  0.72 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "Oldest bill online 2018",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "110_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Main Golf Course",
+   "Address (from Property Tax Spreadsheet)": "1701 Stoneyridge Dr  Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1701 Stoneyridge Dr, Charlotte, NC 28214",
+   "Parcel_ID": "03139101",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  3,390,000 ",
+   "MLS Acerage": "  128.89 ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "Management company to pay",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "111_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "1905 Stoneyridge Dr Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "1905 Stoneyridge Dr, Charlotte, NC 28214",
+   "Parcel_ID": "03139106",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  90,000 ",
+   "MLS Acerage": "  0.68 ",
+   "Regrid Acerage": "  0.68 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L2 B6 M12-367",
+   "Notes": " ",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "109_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "9401 Hickory Creek Rd Charlotte NC 28214",
+   "Address (from Regrid or Google Maps)": "9401 Hickory Creek Rd, Charlotte, NC 28214",
+   "Parcel_ID": "03139107",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  90,000 ",
+   "MLS Acerage": "  0.64 ",
+   "Regrid Acerage": "  0.64 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L1 B6 M12-365",
+   "Notes": "We are responsible for paying for this",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "107_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "Pine Island Dr Charlotte",
+   "Address (from Regrid or Google Maps)": "Pine Island Dr, Charlotte, NC 28214",
+   "Parcel_ID": "03109330",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  25,000 ",
+   "MLS Acerage": "  0.24 ",
+   "Regrid Acerage": "  0.24 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "We are responsible for paying for this",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "105_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "Stoneyridge Dr Charlotte",
+   "Address (from Regrid or Google Maps)": "Stoneyridge Dr, Charlotte, NC 28214",
+   "Parcel_ID": "03109323",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.50 ",
+   "Regrid Acerage": "  0.50 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "Oldest bill online 2018",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "106_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "PICC, LLC\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "PICC Golf Course",
+   "Address (from Property Tax Spreadsheet)": "Stoneyridge Dr Charlotte",
+   "Address (from Regrid or Google Maps)": "Stoneyridge Dr, Charlotte, NC 28214",
+   "Parcel_ID": "03109324",
+   "County": "Mecklenburg",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "  0.56 ",
+   "Regrid Acerage": "  0.56 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "Oldest bill online 2018",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "112_Real Property",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Sand Mountain Investments, LLC\t\t\t",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Sand Mountain",
+   "Address (from Property Tax Spreadsheet)": "1279 Brashers Chapel Road",
+   "Address (from Regrid or Google Maps)": "1279 Brashers Chapel Rd, Albertville, AL 35951",
+   "Parcel_ID": "16-09-29-0-000-018.000",
+   "County": "Marshall",
+   "Property Type": "Real Property",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Operational",
+   "2023 Value": "  106,800 ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "  29.60 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Com NW Cor SE-NE SEC 29-8-4E TN S TOSO ROW BRASHERS CHAPEL RD TN TO POBTN ELY 843.39; SELY 1392.47'; W TOSW COR SE-NE; TN N ALG W LN SE-NETO POB 30.5 ACC635/795 & 661/109 & 670/886",
+   "Notes": "Suite updated",
+   "Questions & Concerns": "I do not have access to Alabama MLS to get correct acerage",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "3_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "The Shoppes at Waterside Crossing, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Shoppes at Waterside Main",
+   "Address (from Property Tax Spreadsheet)": "#14 Waterside Crossing",
+   "Address (from Regrid or Google Maps)": "121 179 Cross Center Rd, Lowesville, NC 28037",
+   "Parcel_ID": "74814",
+   "County": "Lincoln",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  14,321,643 ",
+   "MLS Acerage": "  8.80 ",
+   "Regrid Acerage": "  8.68 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "121 173 Cross Center Rd",
+   "Notes": "Bill may be sent & paid by Leslie Hudson",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "8_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Parking Lot (New)",
+   "Address (from Property Tax Spreadsheet)": "1527 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1527 W Trade St, Charlotte, NC 28208",
+   "Parcel_ID": "07101907",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  284,700 ",
+   "MLS Acerage": "  0.24 ",
+   "Regrid Acerage": "  0.24 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P5 &6 M722-591",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Y"
+   },
+   "Water Quality (G": {
+      "B)": "G"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "20_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1530 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1530 Duckworth Av, Charlotte, NC 28208",
+   "Parcel_ID": "07101928",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  337,500 ",
+   "MLS Acerage": "  0.45 ",
+   "Regrid Acerage": "  0.45 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L1 P2 M884-469",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "9_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Parking Lot (New)",
+   "Address (from Property Tax Spreadsheet)": "1531 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1531 W Trade St, Charlotte, NC 28216",
+   "Parcel_ID": "07101908",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  210,500 ",
+   "MLS Acerage": "  0.17 ",
+   "Regrid Acerage": "  0.17 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L7 M722-591",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "19_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1534 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1534 Duckworth Av, Charlotte, NC 28208",
+   "Parcel_ID": "07101927",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  2,300 ",
+   "MLS Acerage": "  0.01 ",
+   "Regrid Acerage": "  0.01 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "P2 M884-469",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "11_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Arts Factory Land",
+   "Address (from Property Tax Spreadsheet)": "1535 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1535 W Trade St, Charlotte, NC 28216",
+   "Parcel_ID": "07101909",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  147,700 ",
+   "MLS Acerage": "  0.13 ",
+   "Regrid Acerage": "  0.13 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L8 M722-591",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "18_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1544 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1544 Duckworth Ave, Charlotte, NC 28208",
+   "Parcel_ID": "07101926",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.18 ",
+   "Regrid Acerage": "  0.18 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L3 M884 469",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "12_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Arts Factory",
+   "Address (from Property Tax Spreadsheet)": "1545 W Trade St Charlotte",
+   "Address (from Regrid or Google Maps)": "1545 W Trade St, Charlotte, NC 28216",
+   "Parcel_ID": "07101911",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Rental Office",
+   "2023 Value": "  2,242,700 ",
+   "MLS Acerage": "  0.95 ",
+   "Regrid Acerage": "  0.95 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L9-12 M722-591 & L5 M884-469 & PT of Closed R/W",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "17_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Arts Factory Parking Lot",
+   "Address (from Property Tax Spreadsheet)": "1548 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1548 Duckworth Av, Charlotte, NC 28208",
+   "Parcel_ID": "07101925",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Operational",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.13 ",
+   "Regrid Acerage": "  0.13 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L4 M884-469",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "14_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1600 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1600 Duckworth Ave, Charlotte, NC 28208",
+   "Parcel_ID": "07101923",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.16 ",
+   "Regrid Acerage": "  0.16 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "LA M967-345 & PT of Closed R/W",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "16_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1604 Duckworth Av Charlotte",
+   "Address (from Regrid or Google Maps)": "1604 Duckworth Ave, Charlotte, NC 28208",
+   "Parcel_ID": "07101922",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.11 ",
+   "Regrid Acerage": "  0.11 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "LB M967-345",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "15_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1612 Duckworth Av Charlotte",
+   "Address (from Regrid or Google Maps)": "1612 Duckworth Av, Charlotte, NC 28208",
+   "Parcel_ID": "07101920",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.12 ",
+   "Regrid Acerage": "  0.12 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "LD M967-345",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "13_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "West End Land",
+   "Address (from Property Tax Spreadsheet)": "1620 Duckworth Av Charlotte NC 28208",
+   "Address (from Regrid or Google Maps)": "1620 Duckworth Ave, Charlotte, NC 28208",
+   "Parcel_ID": "07101919",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "Undeveloped Land",
+   "2023 Value": "  225,000 ",
+   "MLS Acerage": "  0.11 ",
+   "Regrid Acerage": "  0.11 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "L1 B2 M3-400",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "10_New South",
+   "Property_ID": "",
+   "Legal Name (Entity)": "West End Investments, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Garage",
+   "Address (from Property Tax Spreadsheet)": "19505 Liverpool PY Cornelius NC 28031",
+   "Address (from Regrid or Google Maps)": "",
+   "Parcel_ID": "00527114",
+   "County": "Mecklenburg",
+   "Property Type": "New South",
+   "Management": "New South",
+   "Business Purpose": "",
+   "2023 Value": "  -   ",
+   "MLS Acerage": " ? ",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "Business Personal Property",
+   "Notes": "Property Locations do not match 2022 v. 2023",
+   "Questions & Concerns": "No parcel ID",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "N"
+   },
+   "Water Quality (G": {
+      "B)": "B"
+   },
+   "Wet Land (Y": {
+      "N)": "N"
+   }
+},
+ {
+   "Order_ID": "2_Tire Stores",
+   "Property_ID": "",
+   "Legal Name (Entity)": "Griffin Bros. Auto Centers, LLC",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "Mavis Tire",
+   "Address (from Property Tax Spreadsheet)": "301 E. Marion Street",
+   "Address (from Regrid or Google Maps)": "301 E Marion St, Shelby, NC 28150",
+   "Parcel_ID": "1270304",
+   "County": "Cleveland",
+   "Property Type": "Tire Stores",
+   "Management": "Griffin Brothers",
+   "Business Purpose": "Rental Retail",
+   "2023 Value": "  -   ",
+   "MLS Acerage": "",
+   "Regrid Acerage": "  0.76 ",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "GBSB",
+   "Notes": "Paid by Mavis; Deleted from insurance coverage",
+   "Questions & Concerns": "Regrid says parcel ID is 2547301924; MLS says parcel ID is 17308",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": ""
+   },
+   "Water Quality (G": {
+      "B)": ""
+   },
+   "Wet Land (Y": {
+      "N)": ""
+   }
+},
+ {
+   "Order_ID": "",
+   "Property_ID": "",
+   "Legal Name (Entity)": "",
+   "Entity Abr.": "",
+   "Total Category": "",
+   "Description": "",
+   "Address (from Property Tax Spreadsheet)": "",
+   "Address (from Regrid or Google Maps)": "",
+   "Parcel_ID": "",
+   "County": "",
+   "Property Type": "",
+   "Management": "",
+   "Business Purpose": "",
+   "2023 Value": "",
+   "MLS Acerage": "",
+   "Regrid Acerage": "",
+   "TBA": "",
+   "GLA": "",
+   "Load Factor": "",
+   "Details": "",
+   "Notes": "",
+   "Questions & Concerns": "",
+   "Edited Parcel ID": "",
+   "Edited Address": "",
+   "Open Range Notes": "",
+   "Flood Zone Flag(Y": {
+      "N)": "Source::https://msc.fema.gov/portal/search?AddressQuery=138%20LL%20Harwell%20Rd%20Gastonia%20NC%2028056"
+   },
+   "Water Quality (G": {
+      "B)": "Source: https://mywaterway.epa.gov/community/138%20LL%20Harwell%20Rd%20Gastonia%20NC%2028056/overview"
+   },
+   "Wet Land (Y": {
+      "N)": "Source: https://fwsprimary.wim.usgs.gov/wetlands/apps/wetlands-mapper/"
+   }
+}
+]

@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Open Range – Griffin Brothers Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://unpkg.com/maplibre-gl@2.4.0/dist/maplibre-gl.css" rel="stylesheet" />
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    #map { position: absolute; top: 0; bottom: 0; width: 100%; }
+    .sidebar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 250px;
+      height: 100%;
+      background: white;
+      padding: 12px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      overflow-y: auto;
+      z-index: 10;
+    }
+    .tool-tabs {
+      margin-top: 12px;
+    }
+    .tool-tab {
+      padding: 8px;
+      border-bottom: 1px solid #ccc;
+      cursor: pointer;
+    }
+    .tool-tab:hover, .tool-tab.active {
+      background: #e0e0e0;
+      font-weight: bold;
+    }
+    .tool-content {
+      margin-top: 10px;
+      padding: 8px;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      display: none;
+    }
+    .toolbar {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: white;
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      border-radius: 4px;
+      z-index: 10;
+    }
+    .bottom-panel {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.9);
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .scenario-option {
+      padding: 4px;
+      margin: 4px 0;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      background: #f1f1f1;
+    }
+    .scenario-option:hover {
+      background: #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div class="sidebar">
+    <h3>Open Range Tools</h3>
+    <input type="text" id="parcelInput" placeholder="Enter Parcel ID" style="width: 100%; padding: 6px; margin-bottom: 10px;"/>
+    <button onclick="zoomToParcel()" style="width: 100%; margin-bottom: 10px;">Search Parcel</button>
+
+    <div class="tool-tabs">
+      <div class="tool-tab" onclick="showTool('analysis')">Land Analysis</div>
+      <div class="tool-tab" onclick="showTool('scenarios')">Developer Scenarios</div>
+      <div class="tool-tab" onclick="showTool('management')">Land Management</div>
+      <div class="tool-tab" onclick="showTool('proforma')">Pro Forma</div>
+    </div>
+
+    <div id="tool-analysis" class="tool-content">Toggle slope, water, easements.</div>
+
+    <div id="tool-scenarios" class="tool-content">
+      <p>Select a scenario to preview development layouts:</p>
+      <div class="scenario-option" onclick="applyScenario('brookhill_townhomes')">Brookhill Townhomes (Parcel 14712301)</div>
+      <div class="scenario-option" onclick="applyScenario('mixed_use_southend')">Mixed-Use South End (Parcel 14711210)</div>
+      <div class="scenario-option" onclick="applyScenario('affordable_apartments')">Affordable Apartments (Parcel 14714444)</div>
+    </div>
+
+    <div id="tool-management" class="tool-content">Add parking, patrols, etc.</div>
+    <div id="tool-proforma" class="tool-content">Display NOI, cap rate, etc.</div>
+  </div>
+
+  <div class="toolbar">
+    <button onclick="saveSnapshot()">💾 Save</button>
+    <button onclick="exportPDF()">📄 Export PDF</button>
+  </div>
+
+  <div class="bottom-panel" id="financialPanel">
+    <strong>NOI:</strong> $87,000 &nbsp;|&nbsp;
+    <strong>5-Year Value:</strong> $2.1M &nbsp;|&nbsp;
+    <strong>Cap Rate:</strong> 4.1%
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@2.4.0/dist/maplibre-gl.js"></script>
+  
+  <script>
+ let parcelData = [];
+
+
+fetch("http://localhost:8000/parcel_data_final.json")
+
+  .then(response => response.json())
+  .then(data => {
+    parcelData = data;
+
+
+
+    console.log("Parcel data loaded:", parcelData);
+
+//    function searchParcel(inputID) {
+//  const parcel = parcelData.find(p => p.Parcel_ID === inputID);
+
+//  if (!parcel) {
+//    alert("Parcel ID not found."); // <-- cleaned message
+//    return;
+//  }
+
+  // zoom to it, show info, etc.
+//  map.setView([parcel.lat, parcel.lng], 16);
+//}
+
+    renderParcelsOnMap();
+  })
+  .catch(error => {
+    console.error("Error loading parcel data:", error);
+  });
+
+
+//  function zoomToParcel() {
+//  const parcelID = document.getElementById('parcelInput').value;
+//  const parcel = parcelData.find(p => p.Parcel_ID === parcelID);
+//  if (parcel) {
+//    map.flyTo({ center: [parcel.lng, parcel.lat], zoom: 17 });
+//    document.getElementById("financialPanel").innerHTML =
+//      `<strong>NOI:</strong> ${parcel.noi} &nbsp;|&nbsp; ` +
+//      `<strong>5-Year Value:</strong> ${parcel.value} &nbsp;|&nbsp; ` +
+//      `<strong>Cap Rate:</strong> ${parcel.cap_rate}`;
+//  } else {
+//    alert("Parcel ID not found in data.");
+//  }
+//}
+
+function zoomToParcel() {
+  const searchValue = document.getElementById("parcelInput").value.trim();
+
+  // Try to find by Parcel_ID or "Parcel ID #"
+  const parcel = parcelData.find(p => p.Parcel_ID === searchValue );
+
+  if (parcel) {
+    if (parcel.lng && parcel.lat) {
+      map.flyTo({ center: [parcel.lng, parcel.lat], zoom: 17 });
+      updateFinancialPanel(parcel);
+      return;
+    }
+    // fallback to geocode parcel address
+    geocodeAddress(parcel["Address (from Regrid or Google Maps)"]);
+  } else {
+    // assume user typed an address
+    geocodeAddress(searchValue);
+  }
+}
+
+function geocodeAddress(address) {
+  fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(address)}`)
+    .then(res => res.json())
+    .then(data => {
+      if (data && data.length > 0) {
+        const lat = parseFloat(data[0].lat);
+        const lon = parseFloat(data[0].lon);
+        map.flyTo({ center: [lon, lat], zoom: 17 });
+        document.getElementById("financialPanel").innerHTML = `<strong>Address:</strong> ${address}`;
+      } else {
+        alert("Address not found.");
+      }
+    })
+    .catch(err => console.error("Geocoding error:", err));
+}
+
+function updateFinancialPanel(parcel) {
+  document.getElementById("financialPanel").innerHTML =
+    `<strong>Parcel ID:</strong> ${parcel.Parcel_ID} &nbsp;|&nbsp;` +
+    `<strong>Address:</strong> ${parcel["Address (from Regrid or Google Maps)"]} &nbsp;|&nbsp;` +
+    `<strong>Legal Name:</strong> ${parcel["Legal Name (Entity)"]} &nbsp;|&nbsp;` +
+    (parcel.noi ? `<strong>NOI:</strong> ${parcel.noi} &nbsp;|&nbsp;` : "") +
+    (parcel.value ? `<strong>5-Year Value:</strong> ${parcel.value} &nbsp;|&nbsp;` : "") +
+    (parcel.cap_rate ? `<strong>Cap Rate:</strong> ${parcel.cap_rate}` : "");
+}
+
+
+function renderParcelsOnMap() {
+  parcelData.forEach(parcel => {
+    new maplibregl.Marker()
+      .setLngLat([parcel.lng, parcel.lat])
+      .setPopup(new maplibregl.Popup().setHTML(
+        `<strong>Parcel:</strong> ${parcel.parcel_id}<br>` +
+        `<strong>NOI:</strong> ${parcel.noi}<br>` +
+        `<strong>Value:</strong> ${parcel.value}<br>` +
+        `<strong>Cap Rate:</strong> ${parcel.cap_rate}`
+      ))
+      .addTo(map);
+  });
+}
+
+</script>
+  <script>
+    const map = new maplibregl.Map({
+      container: 'map',
+      style: {
+        version: 8,
+        sources: {
+          osm: {
+            type: 'raster',
+            tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+            tileSize: 256,
+            attribution: '© OpenStreetMap contributors'
+          }
+        },
+        layers: [
+          { id: 'osm', type: 'raster', source: 'osm' }
+        ]
+      },
+      center: [-80.8431, 35.2271],
+      zoom: 13
+    });
+
+    function saveSnapshot() {
+      alert("Scenario saved!");
+    }
+    function exportPDF() {
+      alert("Exporting to PDF...");
+    }
+
+    
+    window.onload = function() {
+      showTool('analysis');
+    };
+
+    function showTool(tool) {
+      const tabs = document.querySelectorAll('.tool-tab');
+      tabs.forEach(tab => tab.classList.remove('active'));
+      const contents = document.querySelectorAll('.tool-content');
+      contents.forEach(div => div.style.display = 'none');
+      document.querySelector(`.tool-tab[onclick*="${tool}"]`).classList.add('active');
+      document.getElementById(`tool-${tool}`).style.display = 'block';
+    }
+
+    function applyScenario(scenarioKey) {
+      const scenarios = {
+        'brookhill_townhomes': {
+          center: [-80.8651, 35.2158],
+          zoom: 17,
+          noi: '$87,000',
+          value: '$2.1M',
+          caprate: '4.1%'
+        },
+        'mixed_use_southend': {
+          center: [-80.8600, 35.2200],
+          zoom: 17,
+          noi: '$122,000',
+          value: '$3.5M',
+          caprate: '5.2%'
+        },
+        'affordable_apartments': {
+          center: [-80.8500, 35.2300],
+          zoom: 17,
+          noi: '$65,000',
+          value: '$1.8M',
+          caprate: '3.7%'
+        }
+      };
+      const scenario = scenarios[scenarioKey];
+      map.flyTo({ center: scenario.center, zoom: scenario.zoom });
+      document.getElementById("financialPanel").innerHTML =
+        `<strong>NOI:</strong> ${scenario.noi} &nbsp;|&nbsp; ` +
+        `<strong>5-Year Value:</strong> ${scenario.value} &nbsp;|&nbsp; ` +
+        `<strong>Cap Rate:</strong> ${scenario.caprate}`;
+    }
+  
+
+</script>
+</body>
+</html>
